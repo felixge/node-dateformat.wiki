@@ -9,5 +9,8 @@ Here is the french localisation. Feel free to help!
                 'Jan', 'Fev', 'Mar', 'Avr', 'Mai', 'Jun', 'Juil', 'Aou', 'Sept', 'Oct', 'Nov', 'Dec',
                 'Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin',
                 'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Decembre'
+            ],
+            timeNames: [
+                'a', 'p', 'am', 'pm', 'A', 'P', 'AM', 'PM'
             ]
         };
